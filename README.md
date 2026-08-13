@@ -48,7 +48,7 @@ pig-game/
 
 Clone the repository:
 
-git clone [(https://github.com/samrat-tech30/pig-game.git)]
+git clone https://github.com/samrat-tech30/pig-game.git
 
 Open the project folder and launch index.html in your browser.
 
